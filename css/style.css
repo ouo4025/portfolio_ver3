@@ -73,6 +73,13 @@
 }
 
 
+.twinkle-left,
+.twinkle-right,
+.twinkle2-left,
+.twinkle2-right {
+  pointer-events: none;
+}
+
 .twinkle-left {
   position:absolute;
   top:210px; left:162px;
