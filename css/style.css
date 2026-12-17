@@ -493,7 +493,7 @@
   overflow: hidden;
   background-color: var(--sub-color);
   position: absolute;
-  left: 15%;
+  left: max(20px, calc(50% - 672px));
   top: 38%;
    transform: scaleY(0);
   opacity: 0;
@@ -550,7 +550,7 @@
   background-color: var(--white);
   position: absolute;
   bottom: 254px;
-  left: 680px;
+  left: max(20px, calc(50% - 280px));
 }
 
 .profile .porfile-folder > ul{
@@ -601,7 +601,7 @@
   overflow: hidden;
   position: absolute;
   top: 521px;
-  left: 448px;
+  left: max(20px, calc(50% - 512px));
   z-index: 20;
 }
 
@@ -630,7 +630,7 @@
   overflow: hidden;
   position: absolute;
   top: 461px;
-  left: 455px;
+  left: max(20px, calc(50% - 505px));
   z-index: 20;
 }
 
@@ -653,19 +653,18 @@
 
 .activity{
   width: 491px;
-  height: 336px;
   border-radius: 22px;
   border: 2px solid var(--sub-color);
   background-color: var(--white);
   overflow: hidden;
   position: absolute;
-  top: 449px;
-  left: 300px;
+  top: 320px;
+  left: max(20px, calc(50% - 660px));
   z-index: 20;
 }
 
 .activity-txt{
-  margin: 32px 0 0 34px;
+  margin: 32px 0 32px 32px;
 }
 
 
@@ -691,7 +690,7 @@
   overflow: hidden;
   position: absolute;
   top: 449px;
-  left: 326px;
+  left: max(20px, calc(50% - 634px));
   z-index: 20;
 }
 
@@ -725,7 +724,7 @@
 }
 
 .skill-txt > li:nth-child(1) .progress{
-  width: 96px;
+  width: 129px;
 }
 
 .skill-txt > li:nth-child(2) .progress{
@@ -890,6 +889,7 @@
 }
 
 .project-wrap{
+  --project-offset: clamp(0px, calc(960px - 50vw), calc(50% - 422px));
   max-width: 1370px;
   margin-left: auto;
   position: relative;
@@ -976,6 +976,7 @@
   position: relative;
   width: 804px;
   height: 641px;
+  left: var(--project-offset);
 }
 
 .work .main-tit::before{
@@ -1007,7 +1008,7 @@
   overflow: hidden;
   position: absolute;
   top: 276px;
-  left: 40px;
+  left: calc(40px + var(--project-offset));
   z-index: 20;
   border: 2px solid var(--sub-color);
 }
@@ -1137,7 +1138,7 @@
   display: flex;
   gap: 28px;
   justify-content: flex-end;
-  margin-right: 25%;
+  margin-right: calc(25% - var(--project-offset));
 }
 
 .mobile{
